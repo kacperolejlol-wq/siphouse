@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Scandinavian Clean Eco palette with warm orange/gold accents from logo */
+    --background: 0 0% 100%; /* Pure white */
+    --foreground: 0 0% 15%; /* Dark charcoal for text */
+    
+    --primary: 30 95% 55%; /* Warm orange from logo */
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 35 15% 90%; /* Light warm beige */
+    --secondary-foreground: 0 0% 15%;
+    
+    --accent: 140 35% 45%; /* Natural sage green for eco feel */
+    --accent-foreground: 0 0% 100%;
+    
+    --muted: 0 0% 96%; /* Light gray background */
+    --muted-foreground: 0 0% 40%;
+    
+    --border: 0 0% 90%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold;
+  }
+  
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl tracking-tight;
+  }
+  
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl tracking-tight;
+  }
+  
+  h3 {
+    @apply text-2xl md:text-3xl lg:text-4xl;
+  }
+  
+  h4 {
+    @apply text-xl md:text-2xl;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
